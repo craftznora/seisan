@@ -1,0 +1,10 @@
+{
+  "expo": {
+    "name": "Seisan Mobile",
+    "slug": "seisan-mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "assetBundlePatterns": ["**/*"]
+  }
+}

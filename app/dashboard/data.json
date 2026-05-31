@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1,
+    "header": "Molding output",
+    "type": "Production",
+    "status": "Done",
+    "target": "420",
+    "limit": "450",
+    "reviewer": "Floor Manager"
+  },
+  {
+    "id": 2,
+    "header": "Cutting output",
+    "type": "Production",
+    "status": "Done",
+    "target": "350",
+    "limit": "380",
+    "reviewer": "Floor Manager"
+  },
+  {
+    "id": 3,
+    "header": "Packing output",
+    "type": "Production",
+    "status": "In Process",
+    "target": "230",
+    "limit": "300",
+    "reviewer": "Line Supervisor"
+  },
+  {
+    "id": 4,
+    "header": "Attendance QR scan completion",
+    "type": "Attendance",
+    "status": "In Process",
+    "target": "8",
+    "limit": "10",
+    "reviewer": "HR Desk"
+  },
+  {
+    "id": 5,
+    "header": "Price verification check",
+    "type": "Compliance",
+    "status": "Done",
+    "target": "1",
+    "limit": "1",
+    "reviewer": "Owner Admin"
+  },
+  {
+    "id": 6,
+    "header": "Labor cost update",
+    "type": "Finance",
+    "status": "In Process",
+    "target": "1",
+    "limit": "1",
+    "reviewer": "Accounts Team"
+  },
+  {
+    "id": 7,
+    "header": "Daily profit reconciliation",
+    "type": "Finance",
+    "status": "Done",
+    "target": "1",
+    "limit": "1",
+    "reviewer": "Accounts Team"
+  },
+  {
+    "id": 8,
+    "header": "Monthly variance review",
+    "type": "Analysis",
+    "status": "In Process",
+    "target": "2",
+    "limit": "3",
+    "reviewer": "Operations Head"
+  },
+  {
+    "id": 9,
+    "header": "Worker account approvals",
+    "type": "Administration",
+    "status": "Done",
+    "target": "4",
+    "limit": "5",
+    "reviewer": "Owner Admin"
+  },
+  {
+    "id": 10,
+    "header": "End-of-day report export",
+    "type": "Reporting",
+    "status": "In Process",
+    "target": "0",
+    "limit": "1",
+    "reviewer": "Floor Manager"
+  }
+]
